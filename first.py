@@ -15,4 +15,6 @@ print(df.info())
 
 # 기본 통계
 print("\n기본 통계:")
+
 print(df.describe())
+12312321231
